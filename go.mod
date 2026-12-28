@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.5
 
 require (
-	github.com/andygrunwald/go-jira v1.17.0
+	github.com/andygrunwald/go-jira v1.17.3
 	github.com/sebrandon1/go-toolbox v0.1.4
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
